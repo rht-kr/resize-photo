@@ -1,5 +1,16 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/download", "destination": "/download.html" },
+    { "source": "/guides", "destination": "/guides.html" },
+    { "source": "/guide-compress-kb", "destination": "/guide-compress-kb.html" },
+    { "source": "/guide-heic-to-jpg", "destination": "/guide-heic-to-jpg.html" },
+    { "source": "/guide-exam-photo-checklist", "destination": "/guide-exam-photo-checklist.html" },
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
+    { "source": "/terms", "destination": "/terms.html" },
+    { "source": "/offline", "destination": "/offline.html" }
+  ]
 }
