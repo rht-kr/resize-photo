@@ -2,6 +2,10 @@
 
 A modern, installable (PWA), **100% browser-side** AI creative studio built with React 19 + Vite 8. Zero watermarks, zero mandatory server uploads, responsive on mobile, tablet, and desktop — with both **Apple/Figma Pro Dark** and **Airy Pearl Light** themes.
 
+- **Live Website:** https://resize-photo-seven.vercel.app
+- **GitHub Repository:** https://github.com/rht-kr/resize-photo
+- **Guides & Legal Pages:** [Guides](https://resize-photo-seven.vercel.app/guides) · [KB Compression](https://resize-photo-seven.vercel.app/guide-compress-kb) · [HEIC to JPG](https://resize-photo-seven.vercel.app/guide-heic-to-jpg) · [Exam Photo Checklist](https://resize-photo-seven.vercel.app/guide-exam-photo-checklist) · [About](https://resize-photo-seven.vercel.app/about) · [Contact](https://resize-photo-seven.vercel.app/contact) · [Privacy Policy](https://resize-photo-seven.vercel.app/privacy-policy) · [Terms](https://resize-photo-seven.vercel.app/terms)
+
 ## Included Studio Modules
 
 - **Studio Hub (`Home`)**: 3D spatial hero showcase, live drag-the-beam Before/After filter preview, animated AI Command Simulator, Bento Mosaic, and 3-step workflow cards.
@@ -26,7 +30,7 @@ npm install
 npm run dev
 ```
 
-To enable optional **Live Gemini Multimodal AI** in the Omni-Bar, copy `.env.example` to `.env.local` and set `GEMINI_API_KEY` (never prefix with `VITE_`).
+To enable optional **Live Gemini Multimodal AI** in the Omni-Bar, copy `.env.example` to `.env.local` and set `GEMINI_API_KEY` (never prefix with `VITE_`). Default model: `gemini-3.5-flash-lite` (override via `GEMINI_MODEL`).
 
 ## Build & Lint
 
