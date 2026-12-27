@@ -1,30 +1,30 @@
 import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Sidebar } from './components/Sidebar'
-import { StudioHub } from './components/StudioHub'
-import { StudioFooter } from './components/StudioFooter'
-import { AdSlot } from './components/AdSlot'
-import { CommandBar } from './components/CommandBar'
-import { CompareCanvas } from './components/CompareCanvas'
-import { RightInspector } from './components/RightInspector'
-import { AIAssistantChat } from './components/AIAssistantChat'
-import { TutorialsModal } from './components/TutorialsModal'
-import { ErrorBoundary } from './components/ErrorBoundary'
+import { Sidebar } from './components/layout/Sidebar'
+import { StudioHub } from './components/studio/StudioHub'
+import { StudioFooter } from './components/layout/StudioFooter'
+import { AdSlot } from './components/layout/AdSlot'
+import { CommandBar } from './components/layout/CommandBar'
+import { CompareCanvas } from './components/studio/CompareCanvas'
+import { RightInspector } from './components/studio/RightInspector'
+import { AIAssistantChat } from './components/studio/AIAssistantChat'
+import { TutorialsModal } from './components/studio/TutorialsModal'
+import { ErrorBoundary } from './components/layout/ErrorBoundary'
 import { loadAdSenseScript } from './lib/adsense'
 import { t } from './lib/i18n'
 
 // Lazy-load secondary studio modules so initial landing bundle stays fast on mobile
-const EnhanceView = lazy(() => import('./components/EnhanceView').then((m) => ({ default: m.EnhanceView })))
-const BeautyStudioView = lazy(() => import('./components/BeautyStudioView').then((m) => ({ default: m.BeautyStudioView })))
-const BackgroundView = lazy(() => import('./components/BackgroundView').then((m) => ({ default: m.BackgroundView })))
-const AvatarView = lazy(() => import('./components/AvatarView').then((m) => ({ default: m.AvatarView })))
-const CreatorToolsView = lazy(() => import('./components/CreatorToolsView').then((m) => ({ default: m.CreatorToolsView })))
-const DocScannerView = lazy(() => import('./components/DocScannerView').then((m) => ({ default: m.DocScannerView })))
-const AICreateView = lazy(() => import('./components/AICreateView').then((m) => ({ default: m.AICreateView })))
-const VideoView = lazy(() => import('./components/VideoView').then((m) => ({ default: m.VideoView })))
-const ExamView = lazy(() => import('./components/ExamView').then((m) => ({ default: m.ExamView })))
-const ProToolkitView = lazy(() => import('./components/ProToolkitView').then((m) => ({ default: m.ProToolkitView })))
-const CreativeSuiteView = lazy(() => import('./components/CreativeSuiteView').then((m) => ({ default: m.CreativeSuiteView })))
-const BatchView = lazy(() => import('./components/BatchView').then((m) => ({ default: m.BatchView })))
+const EnhanceView = lazy(() => import('./components/photo/EnhanceView').then((m) => ({ default: m.EnhanceView })))
+const BeautyStudioView = lazy(() => import('./components/photo/BeautyStudioView').then((m) => ({ default: m.BeautyStudioView })))
+const BackgroundView = lazy(() => import('./components/photo/BackgroundView').then((m) => ({ default: m.BackgroundView })))
+const AvatarView = lazy(() => import('./components/photo/AvatarView').then((m) => ({ default: m.AvatarView })))
+const CreatorToolsView = lazy(() => import('./components/creative/CreatorToolsView').then((m) => ({ default: m.CreatorToolsView })))
+const DocScannerView = lazy(() => import('./components/creative/DocScannerView').then((m) => ({ default: m.DocScannerView })))
+const AICreateView = lazy(() => import('./components/creative/AICreateView').then((m) => ({ default: m.AICreateView })))
+const VideoView = lazy(() => import('./components/video/VideoView').then((m) => ({ default: m.VideoView })))
+const ExamView = lazy(() => import('./components/photo/ExamView').then((m) => ({ default: m.ExamView })))
+const ProToolkitView = lazy(() => import('./components/creative/ProToolkitView').then((m) => ({ default: m.ProToolkitView })))
+const CreativeSuiteView = lazy(() => import('./components/creative/CreativeSuiteView').then((m) => ({ default: m.CreativeSuiteView })))
+const BatchView = lazy(() => import('./components/photo/BatchView').then((m) => ({ default: m.BatchView })))
 import { executeAICommand, fetchLiveAIStatus } from './lib/aiClient'
 import { analyzeImageAI, computeSmartCropRect, createSampleSignatureFile } from './lib/aiVision'
 import { convertHeicToJpegFile, isHeicFile } from './lib/heicConverter'

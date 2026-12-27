@@ -23,6 +23,43 @@ A modern, installable (PWA), **100% browser-side** AI creative studio built with
 - **Universal 4-Layer HEIC Converter**: Magic-byte sniff → modern `heic-to` → `heic2any` fallback → PNG retry (lazy-loaded!).
 - **PWA Mobile App**: `manifest.webmanifest` + `sw.js` + native bottom tab bar on mobile (`viewport-fit=cover`).
 
+## Project Structure
+
+```text
+resize-photo/
+├── api/
+│   └── ai-command.js          # Vercel serverless proxy for Gemini AI
+├── docs/
+│   ├── DEPLOYMENT_CHECKLIST.md
+│   ├── PLAY_STORE_LISTING.md
+│   └── THIRD_PARTY_NOTICES.md
+├── public/                    # Static guides, PWA manifest, SW, icons & exam notices
+├── server/
+│   └── aiHandler.js           # Shared Gemini API handler (dev & serverless)
+├── src/
+│   ├── components/
+│   │   ├── creative/          # AI Create, Creator Tools, Creative Suite, Graphic Design, Doc Scanner, Pro Toolkit
+│   │   ├── layout/            # Sidebar, CommandBar, StudioFooter, ErrorBoundary, AdSlot
+│   │   ├── photo/             # Enhance, Beauty, Background, Avatar, Exam & Batch studios
+│   │   ├── studio/            # StudioHub, LiveShowcase, CompareCanvas, RightInspector, TutorialsModal, AIAssistantChat
+│   │   └── video/             # VideoView, MultiTrackTimeline, VideoInspector, VideoPreviewCanvas
+│   ├── lib/                   # Image/video processors, AI command parser, HEIC, PDF, presets & i18n
+│   ├── workers/               # Background removal & image processing web workers
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── store-assets/              # Play Store feature graphic
+├── vercel.json                # Rewrites & security headers
+└── vite.config.js             # Vite config + local AI proxy plugin
+```
+
+## Documentation
+
+- [Deployment Checklist](docs/DEPLOYMENT_CHECKLIST.md)
+- [Play Store Listing](docs/PLAY_STORE_LISTING.md)
+- [Third-Party Notices](docs/THIRD_PARTY_NOTICES.md)
+
 ## Local Setup
 
 ```bash
