@@ -1,5 +1,5 @@
-const CACHE_NAME = 'resizephoto-v3'
-const OFFLINE_URL = '/offline.html'
+const CACHE_NAME = 'resizephoto-v4'
+const OFFLINE_URL = '/offline'
 const PRECACHE_URLS = [
   '/',
   OFFLINE_URL,
