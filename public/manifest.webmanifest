@@ -2,19 +2,64 @@
   "id": "/",
   "name": "ResizePhoto — Free AI Photo & Video Editor",
   "short_name": "ResizePhoto",
-  "description": "Free photo editor to edit, crop, enhance, or add effects & filters to pictures. No watermarks. 100% private on-device AI.",
+  "description": "Free photo editor to resize, compress to exact KB, convert HEIC to JPG, remove backgrounds locally, scan documents to PDF, and edit images or videos with zero watermarks.",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
   "background_color": "#07080d",
   "theme_color": "#07080d",
   "orientation": "any",
   "categories": ["photo", "utilities", "productivity"],
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/logo.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open Photo Studio",
+      "short_name": "Studio",
+      "description": "Resize, crop, and compress photos locally",
+      "url": "/",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Guides & Tutorials",
+      "short_name": "Guides",
+      "description": "Photo compression, HEIC conversion & exam checklists",
+      "url": "/guides",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Install App",
+      "short_name": "Install",
+      "description": "Install ResizePhoto on Android, iPhone, Windows, or Mac",
+      "url": "/download",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]
 }

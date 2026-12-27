@@ -129,6 +129,7 @@ export function StudioFooter({ onSelectView, onOpenCreatorTool, onInstallApp }) 
               <li><button type="button" onClick={() => setActiveDocKey('shortcuts')}>Keyboard Shortcuts</button></li>
               <li><button type="button" onClick={() => setActiveDocKey('faq')}>Help &amp; FAQ</button></li>
               <li><button type="button" onClick={onInstallApp}>Install Mobile App (PWA)</button></li>
+              <li><a href="/download">Download App Guide (All Devices)</a></li>
             </ul>
           </div>
 
