@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://resize-photo-seven.vercel.app/privacy-policy" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — ResizePhoto Neural Studio</title>
+    <meta
+      name="description"
+      content="Read ResizePhoto's Privacy Policy: how browser-local image processing, optional AI commands, localStorage, cookies, and Google AdSense work."
+    />
+    <meta property="og:title" content="Privacy Policy — ResizePhoto Neural Studio" />
+    <meta
+      property="og:description"
+      content="Clear, transparent privacy disclosures for ResizePhoto users, including local editing, cookies, and third-party advertising."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/pages.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>ResizePhoto</span>
+        </a>
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="/about">About Us</a>
+          <a href="/contact">Contact</a>
+          <a href="/privacy-policy" aria-current="page">Privacy Policy</a>
+          <a href="/terms">Terms</a>
+          <a class="nav-cta" href="/">Open Studio</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <span class="eyebrow">Legal &amp; Privacy</span>
+      <h1>Privacy Policy</h1>
+      <p class="lead">
+        Your privacy matters. This policy explains what information ResizePhoto processes (and what
+        it deliberately never collects) when you use
+        <strong>resize-photo-seven.vercel.app</strong>.
+      </p>
+      <p class="meta-line">Last updated: December 27, 2026 · Effective immediately</p>
+
+      <section class="card">
+        <h2>1. Local Image &amp; Video Processing</h2>
+        <p>
+          ResizePhoto is built around client-side browser processing. When you open a photo,
+          signature, document, HEIC image, or video for resizing, compression, cropping, filtering,
+          background removal, PDF export, collage creation, or batch ZIP download, your files are
+          processed directly inside your browser's memory on your own device.
+        </p>
+        <p>
+          We do <strong>not</strong> upload, store, inspect, sell, or share your edited photos or
+          exported files on ResizePhoto servers.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. On-Device AI Models</h2>
+        <p>
+          When you use AI Background Removal, your browser may download a quantized segmentation
+          model from a public model CDN once and cache it locally in browser storage so future
+          edits work faster. No personal photos are sent to that CDN during editing.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Optional Live AI Command Bar</h2>
+        <p>
+          ResizePhoto provides an optional AI Command Bar powered by Google Gemini via a secure
+          server-side route (<code>/api/ai-command</code>). Only when you submit a command in the
+          Command Bar is your text prompt sent to our server route and forwarded to the Gemini API
+          to return structured editing instructions.
+        </p>
+        <ul>
+          <li>We do not store your prompts or build user profiles from them.</li>
+          <li>
+            A compact preview thumbnail (up to ~384px) is sent <strong>only</strong> if you
+            explicitly enable Vision mode before running a command.
+          </li>
+          <li>
+            Basic IP-based rate limiting may run transiently in server memory to prevent abuse and
+            protect service availability.
+          </li>
+          <li>
+            Avoid pasting sensitive personal data (ID numbers, passwords, or private documents)
+            into AI prompts.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Local Storage &amp; Preferences</h2>
+        <p>
+          ResizePhoto uses your browser's <code>localStorage</code> to save simple interface
+          preferences and local counters, such as your selected theme (dark/light), language
+          preference, number of exported files, and estimated bytes saved. You can clear this data
+          at any time via your browser's site settings.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Cookies &amp; Third-Party Advertising (Google AdSense)</h2>
+        <p>
+          ResizePhoto may display advertisements served by <strong>Google AdSense</strong> or other
+          approved third-party advertising partners to help keep core tools free.
+        </p>
+        <ul>
+          <li>
+            Third-party vendors, including Google, use cookies to serve ads based on a user's
+            prior visits to this website or other websites on the internet.
+          </li>
+          <li>
+            Google's use of advertising cookies enables it and its partners to serve ads to users
+            based on their visit to ResizePhoto and/or other sites.
+          </li>
+          <li>
+            Users may opt out of personalized advertising by visiting
+            <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer"
+              >Google Ad Settings</a
+            >.
+          </li>
+          <li>
+            To learn more about how Google uses data from partner sites, visit
+            <a
+              href="https://policies.google.com/technologies/ads"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Google Advertising Policies</a
+            >.
+          </li>
+        </ul>
+        <p>
+          Depending on your region, you may also control cookies through your browser settings or
+          consent banners when advertising is enabled.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Server Logs &amp; Hosting</h2>
+        <p>
+          ResizePhoto is hosted on Vercel. Standard hosting infrastructure may automatically
+          collect minimal technical request metadata (such as IP address, browser type, timestamp,
+          and requested URL) for security, performance monitoring, and error troubleshooting.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Children's Privacy</h2>
+        <p>
+          ResizePhoto does not knowingly collect personal information from children under 13 years
+          of age. If you believe a child has submitted personal data to us (for example, via email),
+          please contact us so we can delete it promptly.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. External Links &amp; Policy Updates</h2>
+        <p>
+          This website may link to external resources (such as official exam portals, GitHub, or
+          Google services). We are not responsible for the privacy practices of third-party sites.
+          We may update this Privacy Policy periodically; the latest revision date will always be
+          displayed at the top of this page.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Contact Us About Privacy</h2>
+        <p>
+          If you have any questions about this Privacy Policy, cookies, or data practices, email
+          us at <a href="mailto:rht.kr16@gmail.com">rht.kr16@gmail.com</a> or visit our
+          <a href="/contact">Contact page</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>© 2026 ResizePhoto Neural Studio · Free &amp; browser-native.</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="/">Home Studio</a>
+          <a href="/about">About Us</a>
+          <a href="/contact">Contact</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms">Terms of Use</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

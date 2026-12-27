@@ -37,22 +37,6 @@ const INFO_DOCS = {
       'Laptop (Chrome / Edge): Click the install icon in the address bar for standalone desktop app mode.',
     ],
   },
-  privacy: {
-    title: 'Privacy Policy',
-    body: [
-      'Your images, selfies, signatures, collages, memes, and videos are processed locally in browser memory — never uploaded for editing or export.',
-      'When live Gemini AI is enabled by the operator and Vision is toggled on, only a compact 384px thumbnail is sent via the server route to generate your requested command.',
-      'Theme, export count, and saved-bytes counters stay in localStorage and can be cleared anytime.',
-    ],
-  },
-  terms: {
-    title: 'Terms of Use',
-    body: [
-      'ResizePhoto is provided "as is" for personal, educational, and creative editing.',
-      'You keep 100% ownership and copyright of every exported photo, collage, meme, avatar, and video.',
-      'Verify official portal specifications independently before submitting government or passport applications.',
-    ],
-  },
   cookies: {
     title: 'Local Storage & Advertising',
     body: [
@@ -145,10 +129,12 @@ export function StudioFooter({ onSelectView, onOpenCreatorTool, onInstallApp }) 
           </div>
 
           <div className="footer-col">
-            <h4>Legal &amp; Privacy</h4>
+            <h4>Legal &amp; Company</h4>
             <ul>
-              <li><button type="button" onClick={() => setActiveDocKey('privacy')}>Privacy Policy</button></li>
-              <li><button type="button" onClick={() => setActiveDocKey('terms')}>Terms of Use</button></li>
+              <li><a href="/about">About Us</a></li>
+              <li><a href="/contact">Contact Us</a></li>
+              <li><a href="/privacy-policy">Privacy Policy</a></li>
+              <li><a href="/terms">Terms of Use</a></li>
               <li><button type="button" onClick={() => setActiveDocKey('cookies')}>Local Storage Notice</button></li>
               <li><button type="button" onClick={() => setActiveDocKey('security')}>Security &amp; Transparency</button></li>
             </ul>
