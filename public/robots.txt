@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://resize-photo-seven.vercel.app/sitemap.xml
+Sitemap: https://resizephoto-app.vercel.app/sitemap.xml

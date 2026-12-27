@@ -2,9 +2,9 @@
 
 A modern, installable (PWA), **100% browser-side** AI creative studio built with React 19 + Vite 8. Zero watermarks, zero mandatory server uploads, responsive on mobile, tablet, and desktop — with both **Apple/Figma Pro Dark** and **Airy Pearl Light** themes.
 
-- **Live Website:** https://resize-photo-seven.vercel.app
+- **Live Website:** https://resizephoto-app.vercel.app
 - **GitHub Repository:** https://github.com/rht-kr/resize-photo
-- **Guides & Legal Pages:** [Guides](https://resize-photo-seven.vercel.app/guides) · [KB Compression](https://resize-photo-seven.vercel.app/guide-compress-kb) · [HEIC to JPG](https://resize-photo-seven.vercel.app/guide-heic-to-jpg) · [Exam Photo Checklist](https://resize-photo-seven.vercel.app/guide-exam-photo-checklist) · [About](https://resize-photo-seven.vercel.app/about) · [Contact](https://resize-photo-seven.vercel.app/contact) · [Privacy Policy](https://resize-photo-seven.vercel.app/privacy-policy) · [Terms](https://resize-photo-seven.vercel.app/terms)
+- **Guides & Legal Pages:** [Guides](https://resizephoto-app.vercel.app/guides) · [KB Compression](https://resizephoto-app.vercel.app/guide-compress-kb) · [HEIC to JPG](https://resizephoto-app.vercel.app/guide-heic-to-jpg) · [Exam Photo Checklist](https://resizephoto-app.vercel.app/guide-exam-photo-checklist) · [About](https://resizephoto-app.vercel.app/about) · [Contact](https://resizephoto-app.vercel.app/contact) · [Privacy Policy](https://resizephoto-app.vercel.app/privacy-policy) · [Terms](https://resizephoto-app.vercel.app/terms)
 
 ## Included Studio Modules
 

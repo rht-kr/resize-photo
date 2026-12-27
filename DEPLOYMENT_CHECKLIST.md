@@ -3,7 +3,7 @@
 ## Build and hosting
 - [ ] Install dependencies from the lockfile (`npm ci`) on a clean machine.
 - [x] Run `npm run build` and fix every build warning/error that affects the app.
-- [x] Deploy the generated `dist/` directory to Vercel/Netlify. (Auto-deploys from `rht-kr/resize-photo` `main` to https://resize-photo-seven.vercel.app)
+- [x] Deploy the generated `dist/` directory to Vercel/Netlify. (Auto-deploys from `rht-kr/resize-photo` `main` to https://resizephoto-app.vercel.app)
 - [x] Confirm SPA fallback/routing configuration if routes are added later. (`vercel.json` configured with `cleanUrls: true`)
 - [ ] Test HTTPS, custom domain, favicon, metadata and social preview cards.
 
