@@ -121,6 +121,10 @@ export function StudioFooter({ onSelectView, onOpenCreatorTool, onInstallApp }) 
           <div className="footer-col">
             <h4>Resources</h4>
             <ul>
+              <li><a href="/guides">Guides &amp; Tutorials</a></li>
+              <li><a href="/guide-compress-kb">Compress to 20KB / 50KB</a></li>
+              <li><a href="/guide-heic-to-jpg">HEIC to JPG Guide</a></li>
+              <li><a href="/guide-exam-photo-checklist">Exam Photo Checklist</a></li>
               <li><button type="button" onClick={() => setActiveDocKey('guide')}>How Local AI Works</button></li>
               <li><button type="button" onClick={() => setActiveDocKey('shortcuts')}>Keyboard Shortcuts</button></li>
               <li><button type="button" onClick={() => setActiveDocKey('faq')}>Help &amp; FAQ</button></li>
