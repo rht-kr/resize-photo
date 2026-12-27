@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="450" y1="0" x2="450" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#b9c6d9"/><stop offset=".55" stop-color="#eee0d5"/><stop offset="1" stop-color="#f0c998"/></linearGradient>
+    <linearGradient id="ridge" x1="450" y1="220" x2="450" y2="525" gradientUnits="userSpaceOnUse"><stop stop-color="#aeb5af"/><stop offset="1" stop-color="#717f77"/></linearGradient>
+    <linearGradient id="lake" x1="450" y1="413" x2="450" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#93aab0"/><stop offset="1" stop-color="#526d77"/></linearGradient>
+    <linearGradient id="shore" x1="450" y1="380" x2="450" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#c5aa81"/><stop offset="1" stop-color="#887c68"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h900v600H0z"/>
+  <circle cx="671" cy="157" r="61" fill="#f6dfb2" opacity=".9"/>
+  <path d="M0 303 139 167l81 76 114-132 147 169 87-91 126 125 75-75 131 111v106H0V303Z" fill="#9da9a6"/>
+  <path d="m223 243 111-132 102 118-48-29-26 21-34-34-32 38-26-17-24 28-23-15Z" fill="#e5e3db" opacity=".9"/>
+  <path d="m477 280 91-91 126 125 75-75 131 111v105H0v-75l175-95 100 59 101-85 101 51Z" fill="url(#ridge)"/>
+  <path d="M0 399c96-34 160-49 238-25 83 25 130 55 221 36 111-22 187-70 271-43 71 23 116 48 170 33v200H0V399Z" fill="url(#lake)"/>
+  <path d="M0 408c94-31 160-45 238-20 86 27 133 52 221 34 112-23 189-67 271-42 74 22 116 45 170 31" stroke="#ecddc7" stroke-width="5" opacity=".85"/>
+  <path d="M0 481c103-17 168-15 258 1 78 14 119 16 198 1 112-22 176-37 261-20 85 17 125 31 183 15" stroke="#d4d2c2" stroke-width="3" opacity=".45"/>
+  <path d="M0 558c129-49 218-58 302-35 67 18 99 48 183 41 91-8 157-51 231-38 65 11 116 37 184 18v56H0v-42Z" fill="#334b44"/>
+  <path d="m43 600 67-147 18 36 22-69 36 81 18-38 58 137H43Zm577 0 57-130 18 37 33-65 28 75 19-33 60 116H620Z" fill="#273f38"/>
+  <g fill="#273f38"><path d="m63 512 29-70 29 70H63Zm54 45 24-58 24 58h-48Zm658-53 25-61 25 61h-50Zm42 41 30-73 30 73h-60Z"/></g>
+</svg>

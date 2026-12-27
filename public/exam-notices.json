@@ -1,0 +1,183 @@
+{
+  "version": "2026.2",
+  "lastUpdated": "2026-12-27",
+  "disclaimer": "Starter guidelines only. Recruitment boards update rules every year — always click Official Portal to verify the latest notification PDF before final submission.",
+  "notices": [
+    {
+      "id": "ssc-cgl",
+      "sector": "Government",
+      "name": "SSC CGL / CHSL / GD / MTS",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://ssc.gov.in/",
+      "note": "Light/plain background. Many SSC notices require Name & Date of Photo strip at bottom.",
+      "photo": { "width": 413, "height": 531, "minKB": 20, "maxKB": 50, "targetKB": 45, "format": "image/jpeg", "bg": "Plain light / white", "stamp": true },
+      "signature": { "width": 300, "height": 150, "minKB": 10, "maxKB": 20, "targetKB": 18, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "upsc-cse",
+      "sector": "Government",
+      "name": "UPSC CSE / NDA / CDS / CAPF",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://upsconline.nic.in/",
+      "note": "White background, 75% face coverage, Name & DOP often required by recent UPSC circulars.",
+      "photo": { "width": 500, "height": 500, "minKB": 20, "maxKB": 300, "targetKB": 140, "format": "image/jpeg", "bg": "Plain white", "stamp": true },
+      "signature": { "width": 350, "height": 350, "minKB": 20, "maxKB": 300, "targetKB": 80, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "rrb-ntpc",
+      "sector": "Government",
+      "name": "RRB NTPC (Railway)",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://www.rrbapply.gov.in/",
+      "note": "Plain white background, clear ears & face visible without cap or dark glasses.",
+      "photo": { "width": 413, "height": 531, "minKB": 30, "maxKB": 70, "targetKB": 60, "format": "image/jpeg", "bg": "Plain white", "stamp": false },
+      "signature": { "width": 300, "height": 120, "minKB": 30, "maxKB": 49, "targetKB": 42, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "rrb-groupd",
+      "sector": "Government",
+      "name": "RRB Group D (Railway)",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://www.rrbapply.gov.in/",
+      "note": "Plain white/light background. Confirm exact Group D notice KB band before upload.",
+      "photo": { "width": 413, "height": 531, "minKB": 20, "maxKB": 50, "targetKB": 44, "format": "image/jpeg", "bg": "Plain white", "stamp": false },
+      "signature": { "width": 300, "height": 120, "minKB": 10, "maxKB": 40, "targetKB": 28, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "ibps-sbi",
+      "sector": "Government",
+      "name": "IBPS / SBI PO & Clerk (Banking)",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://www.ibps.in/",
+      "note": "Color passport photo on light/white background; black-ink signature on white paper.",
+      "photo": { "width": 200, "height": 230, "minKB": 20, "maxKB": 50, "targetKB": 44, "format": "image/jpeg", "bg": "Light / white", "stamp": false },
+      "signature": { "width": 140, "height": 60, "minKB": 10, "maxKB": 20, "targetKB": 16, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "police-exam",
+      "sector": "Government",
+      "name": "Police Recruitment (State / CAPF / Constable)",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://www.india.gov.in/",
+      "note": "Editable starter dimensions — always confirm state police board notice PDF before upload.",
+      "photo": { "width": 413, "height": 531, "minKB": 20, "maxKB": 50, "targetKB": 45, "format": "image/jpeg", "bg": "Plain white / light blue", "stamp": true },
+      "signature": { "width": 280, "height": 100, "minKB": 10, "maxKB": 20, "targetKB": 18, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "jee-main",
+      "sector": "Government",
+      "name": "NTA JEE Main",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://jeemain.nta.nic.in/",
+      "note": "White background, 80% face coverage including ears visible clearly.",
+      "photo": { "width": 413, "height": 531, "minKB": 10, "maxKB": 200, "targetKB": 140, "format": "image/jpeg", "bg": "Plain white", "stamp": false },
+      "signature": { "width": 300, "height": 100, "minKB": 4, "maxKB": 30, "targetKB": 22, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "neet-ug",
+      "sector": "Government",
+      "name": "NTA NEET UG",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://exams.nta.ac.in/NEET/",
+      "note": "White background, 80% face coverage, Name & Date of Photo typically requested.",
+      "photo": { "width": 413, "height": 531, "minKB": 10, "maxKB": 200, "targetKB": 140, "format": "image/jpeg", "bg": "Plain white", "stamp": true },
+      "signature": { "width": 300, "height": 100, "minKB": 4, "maxKB": 30, "targetKB": 22, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "cuet-ug",
+      "sector": "Government",
+      "name": "NTA CUET UG / PG",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://cuet.nta.nic.in/",
+      "note": "Plain white background, 80% face visible, color or B&W allowed per notice.",
+      "photo": { "width": 413, "height": 531, "minKB": 10, "maxKB": 200, "targetKB": 130, "format": "image/jpeg", "bg": "Plain white", "stamp": false },
+      "signature": { "width": 300, "height": 100, "minKB": 4, "maxKB": 30, "targetKB": 22, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "state-psc-exam",
+      "sector": "Government",
+      "name": "State Exam / PSC / UP / Bihar / MP",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://www.india.gov.in/",
+      "note": "Editable starter dimensions — always confirm exact state board circular before upload.",
+      "photo": { "width": 413, "height": 531, "minKB": 20, "maxKB": 50, "targetKB": 45, "format": "image/jpeg", "bg": "Plain light / white", "stamp": true },
+      "signature": { "width": 280, "height": 100, "minKB": 10, "maxKB": 20, "targetKB": 18, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "aadhaar-uidai",
+      "sector": "Government",
+      "name": "Aadhaar Card (UIDAI Info)",
+      "year": "2026",
+      "status": "Centre Capture",
+      "officialUrl": "https://uidai.gov.in/",
+      "note": "Official Aadhaar photos are usually captured live at UIDAI enrolment centres; use this starter size only for supporting ID printouts.",
+      "photo": { "width": 413, "height": 531, "minKB": 15, "maxKB": 100, "targetKB": 65, "format": "image/jpeg", "bg": "Plain white", "stamp": false },
+      "signature": { "width": 300, "height": 100, "minKB": 10, "maxKB": 30, "targetKB": 20, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "pan-card",
+      "sector": "Government",
+      "name": "PAN Card (NSDL / UTIITSL)",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://www.onlineservices.nsdl.com/",
+      "note": "Square color portrait & clean black-ink signature on pure white background.",
+      "photo": { "width": 213, "height": 213, "minKB": 10, "maxKB": 50, "targetKB": 42, "format": "image/jpeg", "bg": "Plain white", "stamp": false },
+      "signature": { "width": 400, "height": 200, "minKB": 10, "maxKB": 50, "targetKB": 35, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "passport-india",
+      "sector": "Government",
+      "name": "Passport Seva (35 × 45 mm)",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://www.passportindia.gov.in/",
+      "note": "Plain white background, neutral expression, no shadows across face.",
+      "photo": { "width": 413, "height": 531, "minKB": 20, "maxKB": 100, "targetKB": 85, "format": "image/jpeg", "bg": "Plain white", "stamp": false },
+      "signature": { "width": 300, "height": 100, "minKB": 10, "maxKB": 30, "targetKB": 20, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "gate-iit",
+      "sector": "Private",
+      "name": "GATE (IIT) Postgraduate Exam",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://gate2026.iitg.ac.in/",
+      "note": "Recent color photo against white background; clear dark ink signature.",
+      "photo": { "width": 480, "height": 640, "minKB": 5, "maxKB": 1000, "targetKB": 220, "format": "image/jpeg", "bg": "Plain white", "stamp": false },
+      "signature": { "width": 560, "height": 160, "minKB": 3, "maxKB": 300, "targetKB": 60, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "cat-iim",
+      "sector": "Private",
+      "name": "CAT (IIM) / XAT / SNAP MBA",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://iimcat.ac.in/",
+      "note": "Passport-size photo taken within last 6 months; plain white/light background.",
+      "photo": { "width": 413, "height": 531, "minKB": 20, "maxKB": 1000, "targetKB": 160, "format": "image/jpeg", "bg": "Plain white / light", "stamp": false },
+      "signature": { "width": 300, "height": 100, "minKB": 10, "maxKB": 80, "targetKB": 40, "format": "image/jpeg", "bg": "Pure white paper" }
+    },
+    {
+      "id": "tcs-nqt",
+      "sector": "Private",
+      "name": "TCS NQT / iON Placement Portal",
+      "year": "2026",
+      "status": "Verify Latest Notice",
+      "officialUrl": "https://www.tcsion.com/",
+      "note": "Formal smart headshot on clean plain background for campus hiring profile.",
+      "photo": { "width": 413, "height": 531, "minKB": 20, "maxKB": 200, "targetKB": 95, "format": "image/jpeg", "bg": "Plain light", "stamp": false },
+      "signature": { "width": 300, "height": 100, "minKB": 10, "maxKB": 50, "targetKB": 25, "format": "image/jpeg", "bg": "Pure white paper" }
+    }
+  ]
+}

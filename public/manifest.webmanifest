@@ -1,0 +1,18 @@
+{
+  "name": "ResizePhoto — Free AI Photo & Video Editor",
+  "short_name": "ResizePhoto",
+  "description": "Free photo editor to edit, crop, enhance, or add effects & filters to pictures. No watermarks. 100% private on-device AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07080d",
+  "theme_color": "#6366f1",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
