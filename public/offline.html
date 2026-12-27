@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offline — ResizePhoto</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/pages.css" />
+  </head>
+  <body>
+    <main class="page-main" style="text-align: center; padding-top: 84px">
+      <img
+        src="/icons/icon-192.png"
+        alt="ResizePhoto icon"
+        width="76"
+        height="76"
+        style="border-radius: 18px; margin-bottom: 18px"
+      />
+      <h1>You're Offline</h1>
+      <p class="lead">
+        ResizePhoto couldn't reach the network right now. Once you reconnect, all tools and cached
+        pages will load right back up.
+      </p>
+      <div class="cta-row" style="justify-content: center">
+        <button
+          type="button"
+          class="btn-primary"
+          style="border: 0; cursor: pointer"
+          onclick="window.location.reload()"
+        >
+          Try Again
+        </button>
+        <a class="btn-secondary" href="/">Back to Studio</a>
+      </div>
+    </main>
+  </body>
+</html>
