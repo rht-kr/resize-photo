@@ -73,16 +73,37 @@
       </p>
 
       <section class="card">
-        <h2>One-Click Install</h2>
-        <p id="installStatus">
-          On Chrome, Edge, or Brave (Android / Windows / Mac / Chromebook), click the button below
-          to install ResizePhoto instantly.
-        </p>
-        <div class="cta-row">
-          <button type="button" class="btn-primary" id="pwaInstallBtn" style="border: 0; cursor: pointer">
-            Install ResizePhoto App
-          </button>
-          <a class="btn-secondary" href="/">Launch Web Studio</a>
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+          <div style="flex: 1; min-width: 240px">
+            <h2>One-Click Install</h2>
+            <p id="installStatus">
+              On Chrome, Edge, or Brave (Android / Windows / Mac / Chromebook), click the button
+              below to install ResizePhoto instantly — or scan the QR code with your phone camera.
+            </p>
+            <div class="cta-row">
+              <button type="button" class="btn-primary" id="pwaInstallBtn" style="border: 0; cursor: pointer">
+                Install ResizePhoto App
+              </button>
+              <a class="btn-secondary" href="/">Launch Web Studio</a>
+              <button type="button" class="btn-secondary" id="copyShareBtn" style="cursor: pointer">
+                Copy Download Link
+              </button>
+            </div>
+          </div>
+          <div style="text-align: center; flex-shrink: 0">
+            <div style="background: #ffffff; padding: 10px; border-radius: 14px; display: inline-block; box-shadow: 0 10px 28px rgba(0,0,0,0.35)">
+              <img
+                src="/icons/download-qr.svg"
+                alt="QR code to install ResizePhoto app"
+                width="148"
+                height="148"
+                style="display: block"
+              />
+            </div>
+            <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 8px">
+              Scan on phone to install
+            </div>
+          </div>
         </div>
       </section>
 
@@ -203,6 +224,21 @@
         installBtn.textContent = 'Installed ✓'
         installBtn.disabled = true
         statusEl.textContent = 'ResizePhoto has been installed on your device!'
+      })
+
+      var copyShareBtn = document.getElementById('copyShareBtn')
+      copyShareBtn.addEventListener('click', function () {
+        var url = 'https://resizephoto-app.vercel.app/download'
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () {
+            copyShareBtn.textContent = 'Link Copied ✓'
+            setTimeout(function () { copyShareBtn.textContent = 'Copy Download Link' }, 2000)
+          }).catch(function () {
+            window.prompt('Copy this link:', url)
+          })
+        } else {
+          window.prompt('Copy this link:', url)
+        }
       })
 
       installBtn.addEventListener('click', function () {
