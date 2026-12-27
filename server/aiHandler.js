@@ -161,7 +161,7 @@ export function getAIStatus() {
   return {
     live: configured,
     provider: configured ? 'gemini' : 'local',
-    model: process.env.GEMINI_MODEL || 'gemini-2.5-flash',
+    model: process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite',
   }
 }
 
@@ -207,7 +207,7 @@ export async function handleAICommand({ body, ip }) {
     })
   }
 
-  const model = (process.env.GEMINI_MODEL || 'gemini-2.5-flash').trim()
+  const model = (process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite').trim()
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`
 
   try {

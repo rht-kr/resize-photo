@@ -74,7 +74,7 @@ export function CommandBar({
           className={`engine-pill ${isLive ? 'live' : 'local'}`}
           title={
             isLive
-              ? `Connected to live server AI (${aiStatus.model || 'gemini-2.5-flash'}). Key stays on server.`
+              ? `Connected to live server AI (${aiStatus.model || 'gemini-3.5-flash-lite'}). Key stays on server.`
               : 'Running local on-device parser. Add GEMINI_API_KEY in .env.local for live Gemini AI.'
           }
         >
