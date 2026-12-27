@@ -51,7 +51,7 @@ Note: Government exam and passport presets are editable convenience starting poi
 | **Privacy Policy URL** | `https://resizephoto-app.vercel.app/privacy-policy` |
 | **Terms of Use URL** | `https://resizephoto-app.vercel.app/terms` |
 | **Support Email** | `rht.kr16@gmail.com` |
-| **Suggested Package ID** | `app.vercel.resizephoto.twa` |
+| **Package ID (Verified from AAB)** | `app.vercel.resizephoto_app.twa` |
 | **Category** | Photography (or Tools) |
 | **Pricing** | Free |
 | **512×512 App Icon** | `public/icons/icon-512.png` (ready) |
@@ -85,7 +85,7 @@ Template (do **not** deploy with placeholder values):
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "app.vercel.resizephoto.twa",
+      "package_name": "app.vercel.resizephoto_app.twa",
       "sha256_cert_fingerprints": [
         "YOUR_REAL_SHA256_FINGERPRINT_FROM_PWABUILDER_OR_PLAY_CONSOLE"
       ]

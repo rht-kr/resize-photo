@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.resizephoto_app.twa",
+      "sha256_cert_fingerprints": [
+        "26:C7:BA:24:49:D6:0B:67:DC:18:2C:A9:CD:04:24:DC:04:BB:6A:C6:49:EE:3A:CA:17:93:E2:A6:20:25:E0:BE"
+      ]
+    }
+  }
+]
